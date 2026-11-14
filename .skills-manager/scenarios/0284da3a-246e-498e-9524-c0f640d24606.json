@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scenario_id": "0284da3a-246e-498e-9524-c0f640d24606",
-  "name": "Default",
+  "name": "common",
   "description": "Default startup scenario",
   "icon": null,
   "sort_order": 0
