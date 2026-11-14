@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc3a1790-3530-4899-87f7-649921f11bea",
+  "path": "create-readme",
+  "path_key": "create-readme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/create-readme",
+    "subpath": "skills\\create-readme",
+    "branch": null
+  }
+}
