@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b75292e0-aa93-4a45-9a34-b8513ca1b131",
+  "path": "release-notes",
+  "path_key": "release-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "phuryn/pm-skills/release-notes",
+    "subpath": "pm-execution\\skills\\release-notes",
+    "branch": null
+  }
+}
