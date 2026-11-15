@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58e70865-5cf0-4ebd-b72f-fa6091c3759d",
+  "path": "android-adb",
+  "path_key": "android-adb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "httprunner/skills/android-adb",
+    "subpath": "android-adb",
+    "branch": null
+  }
+}

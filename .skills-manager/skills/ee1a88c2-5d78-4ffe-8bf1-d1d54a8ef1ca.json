@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee1a88c2-5d78-4ffe-8bf1-d1d54a8ef1ca",
+  "path": "limrun-gradle",
+  "path_key": "limrun-gradle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "limrun-inc/skills/limrun-gradle",
+    "subpath": "skills\\limrun-gradle",
+    "branch": null
+  }
+}

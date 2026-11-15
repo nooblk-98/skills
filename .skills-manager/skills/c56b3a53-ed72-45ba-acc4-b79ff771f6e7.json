@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c56b3a53-ed72-45ba-acc4-b79ff771f6e7",
+  "path": "adaptive",
+  "path_key": "adaptive",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "android/skills/adaptive",
+    "subpath": "jetpack-compose\\adaptive",
+    "branch": null
+  }
+}

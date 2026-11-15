@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c37f6c73-1107-42d3-8ea1-8900151d19a2",
+  "path": "design-polish",
+  "path_key": "design-polish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "chunkytofustudios/flutter-skills/design-polish",
+    "subpath": "skills\\design-polish",
+    "branch": null
+  }
+}
