@@ -3,5 +3,9 @@
   "scenario_id": "3cbd5ba6-47cf-47e5-bf4c-5855e4f5a899",
   "skill_id": "c37f6c73-1107-42d3-8ea1-8900151d19a2",
   "sort_order": 6,
-  "tools": {}
+  "tools": {
+    "claude_code": true,
+    "codex": true,
+    "opencode": false
+  }
 }
