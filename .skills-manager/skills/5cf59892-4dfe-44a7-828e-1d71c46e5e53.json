@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cf59892-4dfe-44a7-828e-1d71c46e5e53",
+  "path": "github-actions",
+  "path_key": "github-actions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "callstackincubator/agent-skills/github-actions",
+    "subpath": "skills\\github-actions",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "378da8d0-2aa4-411d-82f0-c253b448f974",
+  "path": "github-actions-templates",
+  "path_key": "github-actions-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "wshobson/agents/github-actions-templates",
+    "subpath": "plugins\\cicd-automation\\skills\\github-actions-templates",
+    "branch": null
+  }
+}
