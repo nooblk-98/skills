@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7562389-bd73-4d71-9f67-fc0a7f5a896b",
+  "path": "ansible-automation",
+  "path_key": "ansible-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "aj-geddes/useful-ai-prompts/ansible-automation",
+    "subpath": "skills\\ansible-automation",
+    "branch": null
+  }
+}
