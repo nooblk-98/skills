@@ -6,6 +6,7 @@
   "tools": {
     "claude_code": true,
     "codex": true,
+    "oh_my_openagent": true,
     "opencode": true
   }
 }
