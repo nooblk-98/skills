@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a38b5113-061d-4f7a-a654-d49bc134f1be",
+  "path": "rust-skills",
+  "path_key": "rust-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "leonardomso/rust-skills/rust-skills",
+    "subpath": null,
+    "branch": null
+  }
+}

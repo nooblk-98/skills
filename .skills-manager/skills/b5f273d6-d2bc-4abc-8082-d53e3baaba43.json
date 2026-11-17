@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5f273d6-d2bc-4abc-8082-d53e3baaba43",
+  "path": "rust-patterns",
+  "path_key": "rust-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "affaan-m/ecc/rust-patterns",
+    "subpath": "skills\\rust-patterns",
+    "branch": null
+  }
+}

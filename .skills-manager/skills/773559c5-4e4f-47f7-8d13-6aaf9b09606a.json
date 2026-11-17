@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "773559c5-4e4f-47f7-8d13-6aaf9b09606a",
+  "path": "rust-best-practices",
+  "path_key": "rust-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "apollographql/skills/rust-best-practices",
+    "subpath": "skills\\rust-best-practices",
+    "branch": null
+  }
+}
