@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae79dcee-f639-47b9-9096-3e564221937d",
+  "path": "azure-enterprise-infra-planner",
+  "path_key": "azure-enterprise-infra-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoft/azure-skills/azure-enterprise-infra-planner",
+    "subpath": "skills\\azure-enterprise-infra-planner",
+    "branch": null
+  }
+}

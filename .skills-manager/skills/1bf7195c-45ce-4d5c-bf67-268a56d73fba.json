@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bf7195c-45ce-4d5c-bf67-268a56d73fba",
+  "path": "azure-deploy",
+  "path_key": "azure-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoft/azure-skills/azure-deploy",
+    "subpath": "skills\\azure-deploy",
+    "branch": null
+  }
+}

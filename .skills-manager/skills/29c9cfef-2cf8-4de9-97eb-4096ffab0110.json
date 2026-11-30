@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29c9cfef-2cf8-4de9-97eb-4096ffab0110",
+  "path": "handoff",
+  "path_key": "handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/handoff",
+    "subpath": "skills\\productivity\\handoff",
+    "branch": null
+  }
+}

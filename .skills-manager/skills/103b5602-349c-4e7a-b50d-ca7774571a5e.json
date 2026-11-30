@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "103b5602-349c-4e7a-b50d-ca7774571a5e",
+  "path": "import-infrastructure-as-code",
+  "path_key": "import-infrastructure-as-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/import-infrastructure-as-code",
+    "subpath": "skills\\import-infrastructure-as-code",
+    "branch": null
+  }
+}

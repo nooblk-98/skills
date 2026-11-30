@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e40eb71a-100e-4d87-9299-24c46fafd328",
+  "path": "azure-validate",
+  "path_key": "azure-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoft/azure-skills/azure-validate",
+    "subpath": "skills\\azure-validate",
+    "branch": null
+  }
+}
