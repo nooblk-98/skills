@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b0a2a3f-de06-4437-9d56-604dca09af93",
+  "path": "beautiful-article",
+  "path_key": "beautiful-article",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "conardli/garden-skills/beautiful-article",
+    "subpath": "skills\\beautiful-article",
+    "branch": null
+  }
+}
