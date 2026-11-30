@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77023b26-765f-49c7-900c-eb42013f59b4",
+  "path": "azure-prepare",
+  "path_key": "azure-prepare",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "microsoft/azure-skills/azure-prepare",
+    "subpath": "skills\\azure-prepare",
+    "branch": null
+  }
+}

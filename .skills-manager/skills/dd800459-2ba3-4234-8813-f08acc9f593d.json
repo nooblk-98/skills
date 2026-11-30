@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd800459-2ba3-4234-8813-f08acc9f593d",
+  "path": "devops",
+  "path_key": "devops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mindrally/skills/devops",
+    "subpath": "devops",
+    "branch": null
+  }
+}

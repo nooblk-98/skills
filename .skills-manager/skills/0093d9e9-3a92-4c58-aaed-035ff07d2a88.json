@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0093d9e9-3a92-4c58-aaed-035ff07d2a88",
+  "path": "terraform-module-library",
+  "path_key": "terraform-module-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "wshobson/agents/terraform-module-library",
+    "subpath": "plugins\\cloud-infrastructure\\skills\\terraform-module-library",
+    "branch": null
+  }
+}

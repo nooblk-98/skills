@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74bca1fc-1680-4980-bdaa-869708b64e53",
+  "path": "ansible-validator",
+  "path_key": "ansible-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "akin-ozer/cc-devops-skills/ansible-validator",
+    "subpath": "devops-skills-plugin\\skills\\ansible-validator",
+    "branch": null
+  }
+}
