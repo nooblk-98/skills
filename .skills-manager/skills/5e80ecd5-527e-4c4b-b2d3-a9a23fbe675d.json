@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e80ecd5-527e-4c4b-b2d3-a9a23fbe675d",
+  "path": "ui-taste",
+  "path_key": "ui-taste",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "well-known",
+    "ref": "https://skills.sh/site/uizze.sh/ui-taste",
+    "subpath": null,
+    "branch": null
+  }
+}
