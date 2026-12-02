@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "658bbd18-5ce9-4a2b-b3c0-a900ad8257ec",
+  "path": "clickup-task",
+  "path_key": "clickup-task",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/nooblk-98/skills/tree/main/clickup-task",
+    "subpath": "clickup-task",
+    "branch": "main"
+  }
+}
