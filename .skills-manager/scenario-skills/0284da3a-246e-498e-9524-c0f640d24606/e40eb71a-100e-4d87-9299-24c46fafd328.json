@@ -7,6 +7,7 @@
     "claude_code": true,
     "codex": true,
     "maus_bot": true,
+    "mause_bot": true,
     "opencode": true
   }
 }
